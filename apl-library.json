@@ -3,7 +3,7 @@
  "package": "nbdime",
  "version": "1.0.0",
  "title": "مكتبة nbdime للغة APL",
- "description": "مكتبة nbdime للغة APL. كلمات عربية للغة APL تلف حزمة nbdime.",
+ "description": "مقارنة دفاتر Jupyter ودمجها بأسماء عربية: الفروق والإعدادات.",
  "entry": "nbdime_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
